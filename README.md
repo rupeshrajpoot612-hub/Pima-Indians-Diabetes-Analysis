@@ -1,5 +1,11 @@
 # Task 1: Pima Indians Diabetes Analysis
 
+## Intern Details
+
+- Intern ID: **[CITS2473]**
+- Full Name: **[Rupesh Singh]**
+- Duration: **[8 Weeks]**
+
 An end-to-end machine learning project that predicts whether a patient
 has diabetes based on diagnostic health measurements, using the classic
 **Pima Indians Diabetes Dataset**.
